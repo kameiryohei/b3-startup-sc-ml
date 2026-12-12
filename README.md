@@ -20,7 +20,7 @@
 `har_small.npz` は、次のデータセットから、加速度（total_acc）と角速度（body_gyro）の窓と、行動のラベル・被験者の番号を取り出して、1 つのファイルにまとめたものです。
 値は float16 にしています。ラベルは 1〜6 を 0〜5 にずらしています。
 
-- J. Reyes-Ortiz, D. Anguita, A. Ghio, L. Oneto, and X. Parra, "Human Activity Recognition Using Smartphones," UCI Machine Learning Repository, 2012. https://doi.org/10.24432/C54S4K
+- J. Reyes-Ortiz, D. Anguita, A. Ghio, L. Oneto, and X. Parra, "Human Activity Recognition Using Smartphones," UCI Machine Learning Repository, 2013. https://doi.org/10.24432/C54S4K
 - D. Anguita, A. Ghio, L. Oneto, X. Parra, and J. L. Reyes-Ortiz, "A Public Domain Dataset for Human Activity Recognition Using Smartphones," Proc. ESANN 2013.
 
 元のデータセットは [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) で公開されており、`har_small.npz` も同じく CC BY 4.0 です。
