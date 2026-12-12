@@ -1,0 +1,3 @@
+# 採点するために集めた提出（名前が入っているので、リポジトリには入れない）
+grading/submissions/*
+!grading/submissions/.gitkeep
